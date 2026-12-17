@@ -7,6 +7,8 @@ React + TypeScript + Tailwind CSS + Framer Motion + React Three Fiber (Three.js)
 
 ## Featured projects
 
+- **[GymSense AI](https://github.com/parthalti/GymSense-AI)** — full-stack workout-tracking prototype using browser-based MediaPipe pose landmarks for experimental rep/hold estimates, with FastAPI, PostgreSQL, account-based history, and progress analytics. [Live preview](https://gymsense-ai-tpbv.onrender.com). Estimates are experimental; the app does not identify exercises automatically or certify technique/safety.
+
 - **[FlowSight](https://github.com/parthalti/FlowSight)** — explainable traffic analytics with a React dashboard, Flask API, scikit-learn models, and OpenStreetMap road context. Its traffic observations are simulated, not live traffic data.
 - **[RAMS Hospital](https://github.com/parthalti/RAMS-Hospital)** — hospital resource allocation and management, including bed/admission and operating-theatre scheduling workflows.
 - **[KrishiHedg](https://github.com/parthalti/KrishiHedg)** — agriculture-focused market insights, risk analysis, marketplace workflows, and payments.
