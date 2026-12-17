@@ -29,6 +29,7 @@ I'm a third-year Computer Science and Engineering student graduating in **2028**
 
 | Project | What it explores |
 | --- | --- |
+| [**GymSense AI**](https://github.com/parthalti/GymSense-AI) | Full-stack workout-tracking prototype with browser-based pose landmarks, experimental rep/hold estimates, FastAPI, PostgreSQL, and progress history |
 | [**KrishiHedg**](https://github.com/parthalti/KrishiHedg) | Agricultural market insights, risk analysis, forecasting, marketplace workflows, and payments |
 | [**Calorie Burnt Prediction**](https://github.com/parthalti/calorie-burnt-prediction) | A Streamlit machine-learning application for calorie-burn prediction and related analysis |
 | [**3D Portfolio**](https://github.com/parthalti/parth-alti-portfolio) | Personal portfolio built with React, TypeScript, Tailwind CSS, Framer Motion, and React Three Fiber |
