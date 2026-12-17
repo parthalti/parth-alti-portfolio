@@ -2,6 +2,30 @@
 
 Short, interview-friendly notes on the problem, implementation, validation, and limitations of selected projects. These are intentionally written without invented performance metrics or claims of production scale.
 
+## GymSense AI
+
+### Problem
+Workout logs can show completed sessions but do not always provide immediate movement-cycle estimates or a simple view of progress. GymSense AI is an experimental browser-based tracking prototype.
+
+### Implementation
+- React + Vite frontend with a FastAPI backend and PostgreSQL persistence.
+- Browser-based MediaPipe pose landmarks provide joint-angle proxies for an exercise catalogue of 36 movements.
+- Debounced angle-phase logic estimates repetitions; a separate timer estimates eligible hold duration.
+- Landmark visibility indicators, neutral angle-threshold cues, and exercise-specific camera placement guidance.
+- Account authentication, session APIs, Alembic migrations, Docker deployment, and GitHub Actions checks.
+
+### Validation and evidence
+- Frontend production build and unit tests passed in GitHub Actions.
+- Backend migration, API/security, container smoke, and vision unit tests passed in GitHub Actions.
+- Public website smoke test passed; the API readiness endpoint reported the service ready and database reachable.
+- [Source repository](https://github.com/parthalti/GymSense-AI) · [Live preview](https://gymsense-ai-tpbv.onrender.com)
+
+### Important limitations
+The catalogue is not 36 separately trained or validated models. Rep counts and hold durations are experimental estimates from shared pose-angle proxies. The app does not automatically identify the exercise being performed and does not verify complete technique, equipment setup, load, balance, or safety. Public smoke tests do not replace a full authenticated camera/workout test.
+
+### Next improvements
+Capture a consent-safe product demo using a test account, document per-exercise limitations, and keep any accuracy claims tied to a properly validated evaluation.
+
 ## FlowSight
 
 ### Problem
