@@ -10,7 +10,7 @@ const ABOUT_PARA_2 =
   "I'm currently seeking Software Engineering, Backend, and AI/ML internship opportunities where I can keep learning and contribute to useful products.";
 
 const ABOUT_STATS = [
-  { value: "9", label: "Portfolio Projects" },
+  { value: "10", label: "Portfolio Projects" },
   { value: "2028", label: "Expected Graduation" },
   { value: "DSA", label: "Core Focus" },
   { value: "WEB", label: "Development" },
