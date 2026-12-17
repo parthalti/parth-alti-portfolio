@@ -33,9 +33,10 @@ Traffic dashboards can make model outputs look authoritative even when the under
 
 ### Implementation
 - React + Vite interface with a Flask API.
-- Scikit-learn workflows for K-Means grouping, nearest-observation retrieval, decision-tree explanations, and linear-model contributions.
+- A reproducible 2,400-observation synthetic dataset generated with NumPy and pandas.
+- Scikit-learn workflows for K-Means grouping, KNN nearest-observation retrieval, decision-tree explanations, and linear-model contributions.
+- Validated scenario inputs, comparable-record analysis, lane-scenario comparison, and JSON export.
 - OpenStreetMap road context through a public Overpass endpoint when that service responds.
-- Scenario inputs, comparable records, and JSON export.
 
 ### Validation and evidence
 - Backend unit tests and frontend helper tests run through GitHub Actions.
@@ -56,8 +57,10 @@ Hospital resource workflows need to prevent conflicting allocations and make dec
 ### Implementation
 - React + TypeScript frontend; Express + TypeScript API.
 - PostgreSQL with Prisma for persisted entities and relationships.
-- Bed/admission and operating-theatre scheduling workflows.
-- Backend validation, role-based authorization, conflict checks, and audit-oriented records.
+- Bed/admission workflows with transactional availability re-checks to prevent double allocation.
+- Operating-theatre interval conflict detection and an administrator-controlled emergency override workflow.
+- Backend role authorization, duty rosters, configurable occupancy alerts, and audit logging.
+- Jest/Supertest integration tests and a GitHub Actions workflow for backend checks and frontend build.
 
 ### Validation and evidence
 - Jest tests cover interval-overlap behavior and critical backend rules.
@@ -96,18 +99,21 @@ Document API contracts, add automated tests around key analytics and payment fai
 A simple machine-learning app can make a trained model easier to explore than a notebook alone.
 
 ### Implementation
-- Python machine-learning workflow with a Streamlit interface.
-- Inputs are passed through the project’s prediction pipeline and displayed in the app.
+- Python, pandas, NumPy, and scikit-learn training workflow with a Streamlit interface.
+- Data ingestion/merging, cleaning checks, and multicollinearity diagnostics.
+- Compares Linear Regression, Decision Tree, Random Forest, KNN, and scikit-learn Gradient Boosting regressors.
+- Uses an 80/20 train-test split with scaling fitted only on training data, plus 5-fold cross-validation.
+- Includes PCA and K-Means exploratory analysis and MAE/RMSE/R² evaluation.
 
 ### Validation and evidence
 - [Live Streamlit app](https://calorie-burnt-prediction-parthalti.streamlit.app/)
 - [Source repository](https://github.com/parthalti/calorie-burnt-prediction)
 
 ### Important limitations
-A prediction is an estimate from the model, not a medical measurement or personal health recommendation. Model performance should be described only with metrics reproduced from the project's evaluation process.
+The app provides educational estimates, not medical measurements or personal health guidance. The training script currently implements scikit-learn GradientBoostingRegressor, while parts of the project report refer to XGBoost; reconcile this mismatch and reproduce metrics before publishing a specific model name or performance claim. The pipeline can generate synthetic fallback data if source downloads fail.
 
 ### Next improvements
-Document the dataset and evaluation split, show validated model metrics with their context, and add input validation and a small automated test suite if not already present.
+Add a visible dataset provenance indicator, align the report with the actual training code, record reproducible model metrics, and add automated tests for data validation and prediction inputs.
 
 ---
 
