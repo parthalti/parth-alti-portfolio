@@ -24,6 +24,24 @@ export interface Project {
 export const PROJECTS: Project[] = [
   {
     n: "01",
+    name: "GymSense AI",
+    category: "Browser-Based Workout Tracking Prototype",
+    tech: ["React + Vite", "FastAPI", "PostgreSQL", "MediaPipe", "SQLAlchemy", "Docker", "GitHub Actions"],
+    desc: "A full-stack workout-tracking prototype that uses browser-based MediaPipe pose landmarks to estimate joint-angle movement cycles and timed holds across a 36-movement catalogue. It includes account-based workout history and progress analytics.",
+    details: [
+      "Experimental rep and timed-hold estimates with debounced phase tracking",
+      "Landmark visibility indicators, neutral angle cues, and exercise-specific camera setup guidance",
+      "FastAPI authentication and session APIs with PostgreSQL persistence and Alembic migrations",
+      "Frontend and backend checks automated with GitHub Actions",
+      "Does not automatically identify exercises or validate complete technique, load, balance, or safety"
+    ],
+    Visual: BrowserVisual,
+    github: "https://github.com/parthalti/GymSense-AI",
+    demo: "https://gymsense-ai-tpbv.onrender.com",
+    caseStudy: "https://github.com/parthalti/parth-alti-portfolio/blob/main/docs/PROJECT_CASE_STUDIES.md#gymsense-ai",
+  },
+  {
+    n: "09",
     name: "FlowSight",
     category: "Explainable Traffic Analytics",
     tech: ["React + Vite", "Flask", "scikit-learn", "Leaflet", "OpenStreetMap"],
