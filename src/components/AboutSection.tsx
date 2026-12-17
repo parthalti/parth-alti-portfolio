@@ -5,12 +5,12 @@ import TiltCard from "./TiltCard";
 import CornerPanel from "./visuals/CornerPanel";
 
 const ABOUT_PARA_1 =
-  "I'm a B.Tech Computer Science Engineering student who builds working software, not just textbook solutions. My work spans data structures and algorithms, dynamic programming, full-stack web development, backend APIs, and practical problem solving. I enjoy turning ideas into working applications and continuously improving my technical depth through real projects and competitive programming.";
+  "I'm a B.Tech Computer Science Engineering student graduating in 2028, focused on software engineering, backend development, and applied AI/ML. I build full-stack applications, APIs, and practical ML prototypes, and enjoy explaining the design choices, testing approach, and limitations behind each project.";
 const ABOUT_PARA_2 =
-  "I'm currently seeking a Software Engineering internship where algorithmic thinking can become production-quality code.";
+  "I'm currently seeking Software Engineering, Backend, and AI/ML internship opportunities where I can keep learning and contribute to useful products.";
 
 const ABOUT_STATS = [
-  { value: "6+", label: "Shipped Projects" },
+  { value: "9", label: "Portfolio Projects" },
   { value: "2028", label: "Expected Graduation" },
   { value: "DSA", label: "Core Focus" },
   { value: "WEB", label: "Development" },
