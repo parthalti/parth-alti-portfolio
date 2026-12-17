@@ -94,7 +94,7 @@ export const PROJECTS: Project[] = [
     caseStudy: "https://github.com/parthalti/parth-alti-portfolio/blob/main/docs/PROJECT_CASE_STUDIES.md#calorie-burnt-prediction",
   },
   {
-    n: "10",
+    n: "05",
     name: "KrishiHedg",
     category: "AI-Powered Agricultural Price Risk & Hedging Platform",
     tech: ["React + Vite", "Node.js / Express", "Python FastAPI", "SQLAlchemy", "Razorpay", "JWT"],
@@ -111,7 +111,7 @@ export const PROJECTS: Project[] = [
     caseStudy: "https://github.com/parthalti/parth-alti-portfolio/blob/main/docs/PROJECT_CASE_STUDIES.md#krishihedg",
   },
   {
-    n: "10",
+    n: "06",
     name: "Longest Common Subsequence",
     category: "DNA Sequence Alignment",
     tech: ["Python", "Jupyter Notebook", "Dynamic Programming"],
@@ -121,7 +121,7 @@ export const PROJECTS: Project[] = [
     github: "https://github.com/parthalti/LCS-DNA-Alignment",
   },
   {
-    n: "10",
+    n: "07",
     name: "Optimal Binary Search Tree",
     category: "Smart Library Search Optimization",
     tech: ["Python", "Dynamic Programming"],
@@ -131,7 +131,7 @@ export const PROJECTS: Project[] = [
     github: "https://github.com/parthalti/Optimal-Binary-search-Tree",
   },
   {
-    n: "10",
+    n: "08",
     name: "Subarray Allocation Solver",
     category: "Divide & Conquer",
     tech: ["Python", "Jupyter Notebook"],
@@ -141,7 +141,7 @@ export const PROJECTS: Project[] = [
     github: "https://github.com/parthalti/Subarray-allocation-solver",
   },
   {
-    n: "10",
+    n: "09",
     name: "Personal Portfolio Website",
     category: "Web Development",
     tech: ["HTML", "CSS", "JavaScript", "GitHub Pages"],
